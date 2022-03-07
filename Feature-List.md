@@ -21,8 +21,5 @@
 * Users can remove a comment from a meme
 * Users can view comments from other users
 
-6. Story Of Meme
-* Users will be able to read the story of the meme
-
-7. Posting A Meme
+6. Posting A Meme
 * Users will be able to post a meme 
