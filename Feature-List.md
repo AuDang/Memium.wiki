@@ -23,3 +23,6 @@
 
 6. Story Of Meme
 * Users will be able to read the story of the meme
+
+7. Posting A Meme
+* Users will be able to post a meme 
