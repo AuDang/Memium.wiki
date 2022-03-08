@@ -3,3 +3,47 @@
 
 
 https://dbdiagram.io/d/6226932d61d06e6eadbc5e94
+
+//// -- Tables and References
+
+// Creating tables
+Table users {
+  id int [pk, increment] // auto-increment
+  first_name varchar
+  last_name varchar
+  email varchar
+  password varchar
+}
+
+Table memes {
+  id int [pk, increment]
+  name varchar
+  creator_id int
+ }
+
+Table comments {
+  id int [pk, increment]
+  users_id int
+  content text
+  memes_id int
+}
+
+Table likes {
+  users_id int
+  memes_id int
+}
+
+// Users to Comments = one to many
+// Comments to Users = many to one
+
+// Memes to Likes = one to many
+// Likes to Memes = many to one
+
+// Comments to Memes = many to one
+// Memes to Coments = one to many
+
+// Users to Memes = one to many
+// Memes to Users = many to one
+
+// Users to Likes = one to many
+// Likes to Users = many to one
