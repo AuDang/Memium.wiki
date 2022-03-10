@@ -28,7 +28,7 @@
   find the log in button when I am not logged in.
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying the home page. 
-        * So that I can easily log out to keep my information secure.
+            * So that I can easily log out to keep my information secure.
 
 
 Demo User 
