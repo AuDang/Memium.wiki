@@ -33,8 +33,8 @@
 
 ### Demo User 
 
-### Memes
-* Create Memes
+# Memes
+### Create Memes
     * As a logged-in user, I want to be able to post new Memes.
         * When I'm on the `/create-meme` page:
             * I can paste the link of a meme to submit a new Meme.
