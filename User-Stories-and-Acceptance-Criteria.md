@@ -31,9 +31,9 @@
             * So that I can easily log out to keep my information secure.
 
 
-Demo User 
+### Demo User 
 
-Memes
+### Memes
 -Create a Meme
 -view a meme
  
@@ -44,7 +44,7 @@ Memes
 
 
 ### Search
-* As a user I would like to be able to search for a meme via a search button:  
+* As a user I would like to be able to search for a meme via a search button within the navbar:  
    * Within the search function:
-      * I want to be able to find a meme that contains a keyword of what I am looking for 
+      * I want to be able to find a meme that contains a keyword of what I am looking for within the title
  
