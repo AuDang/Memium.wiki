@@ -8,7 +8,7 @@
     * When I enter invalid information within the signup form:
         * I would like to be notified of any invalid or empty text fields with the valid fields being 
           repopulated with my valid entries.
-        * So that I can try again without having to reinput all of my information.
+            * So that I can try again without having to reinput all of my information.
   
 
 ### Log in
