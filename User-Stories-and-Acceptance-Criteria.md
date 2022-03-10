@@ -1,5 +1,5 @@
 # User Stories 
-
+## Users
 ### Sign Up
 * As an unregistered user, I want to be able to create an account via the signup button.
     * When I'm on the `/signup` page:
@@ -33,7 +33,7 @@
 
 ### Demo User 
 
-# Memes
+## Memes
 ### Create Memes
     * As a logged-in user, I want to be able to post new Memes.
         * When I'm on the `/create-meme` page:
