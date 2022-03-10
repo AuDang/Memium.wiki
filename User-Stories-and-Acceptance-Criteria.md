@@ -3,12 +3,12 @@
 ### Sign Up
 * As an unregistered user, I want to be able to create an account via the signup button.
     * When I'm on the signup page:
-        * I would like to be able to enter a username, email, and password 
-        * I would like the website to log me in upon successful account creation 
+        * I would like to be able to enter a username, email, and password. 
+        * I would like the website to log me in upon successful account creation. 
     * When I enter invalid information within the signup form:
         * I would like to be notified of any invalid or empty text fields with the valid fields being 
-          repopulated with my valid entries
-        * So that I can try again without having to reinput all of my information
+          repopulated with my valid entries.
+        * So that I can try again without having to reinput all of my information.
   
 
 ### Log in
@@ -24,8 +24,8 @@
 
 
 ### Log Out
-* As a logged in user I want to log out via an easy find log out button on the navigation bar, preferably where I would 
-  find the log in button when I am not logged in
+* As a logged-in user I want to log out via an easy find log out button on the navigation bar, preferably where I would 
+  find the log in button when I am not logged in.
         * While on any page of the site: 
             * I can log out of my account and be redirected to a page displaying the home page. 
             * So that I can easily log out to keep my information secure.
