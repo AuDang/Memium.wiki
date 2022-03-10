@@ -6,7 +6,7 @@
         * I would like to be able to enter a username, email, and password. 
         * I would like the website to log me in upon successful account creation. 
     * When I enter invalid information within the signup form:
-        * I would like to be notified of any invalid or empty text fields with the valid fields being 
+        * I would like to be notified of any invalid or empty text fields while also having the valid fields being 
           repopulated with my valid entries.
             * So that I can try again without having to reinput all of my information.
   
