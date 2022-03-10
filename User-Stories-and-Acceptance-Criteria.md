@@ -34,9 +34,17 @@
 Demo User 
 
 Memes
+-Create a Meme
+-view a meme
+ 
 -View Comments
--View Likes
--Updating Comments
+-Remove a Like  
+-Add a Comments
 -Deleting Comments
 
-Search
+
+### Search
+* As a user I would like to be able to search for a meme via a search button:  
+   * Within the search function:
+      * I want to be able to find a meme that contains a keyword of what I am looking for 
+ 
