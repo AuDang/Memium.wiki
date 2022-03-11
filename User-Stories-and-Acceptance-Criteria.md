@@ -75,6 +75,8 @@
 * As a logged in user, I want to be able to delete my comment by clicking a delete button associated with the meme.
     * When I'm on the `/meme/:id` page:
         * I can click "Delete" to permanently delete a comment I have posted
+        * I should be prompted to confirm that I want to delete the comment
+        * If deletion is successful, the page should reset, and the comment should be removed from the list 
 
 ### Editing a Comment
 * As a logged in user, I would like to be able to edit a comment that I have made on a meme
