@@ -26,8 +26,9 @@
 ### Log Out
 * As a logged in user I want to log out via an easy find log out button on the navigation bar, preferably where I would find the log in button when I am not logged in.
     * While on any page of the site:
-        * I can log out of my account and be redirected back to the home page. 
-            * So that I can easily log out to keep my information secure.
+        * I can log out of my account and after successfully doing so:
+            * I want to be redirected back to the home page 
+                * So that I can keep my information secure.
             
 
 
@@ -81,6 +82,12 @@
 
 
 ### Adding a Like 
+* As a logged in user, I want to be able to upvote or downvote memes.
+    * When I'm on the `/memes/:id` page:
+        * I can click a button to upvote or downvote the meme.
+            * So that I can show if I like or dislike a meme.
+            * Both buttons will be on the bottom left of each meme
+            * The total of the difference between upvotes and downvotes will be displayed as a total between the two buttons
 
 
 ## Search Bar
