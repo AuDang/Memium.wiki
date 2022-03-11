@@ -47,14 +47,15 @@
 ### Create Memes
 * As a logged in user, I want to be able to post new Memes.
     * When I’m on the `/new-meme` page:
-        * I can paste the link of a meme to submit a new meme.
-            * So that I can share my thoughts and memes with my friends.
+        * There should be a "Create New Meme" button where I can paste the link of a meme to submit a new meme.
+                * So that I can share my thoughts and memes with my friends.
 
 
 ### Viewing a Meme
 * As a logged in or logged out user of Meme-ium, I want to be able to view a selection of the most recent memes.
     * When I'm on the memes page:
         * I can view the most recently posted memes and all of it's associated contents.
+        * From the list of assorted memes, I can click on a specific meme and be directed to that `/meme:id`
 * As a logged in or logged out user of Meme-ium, I want to be able to view a specific meme along with its associated 
   comments, likes, and descriptions
 
