@@ -34,11 +34,13 @@
 
 
 ### Demo User 
-* As an unregistered user, I would like an easy to find and clear button on both the /signup and /login pages to allow me 
-  to visit the site as a guest without signing up or logging in.
+* As an unregistered user, I would like an easy to find button within the navigation bar on both the `/signup` and `/login` pages to allow me 
+  to visit the site as a guest without the need to sign up or log in.
     * When I'm on either the `/signup` or `/login` pages:
         * I can click on a Demo User button to log me in and allow me access as a guest user. 
         * I can still have the ability to sign up for the website at any point via clicking the signup button.
+        * I should still have full functionality to search for memes:
+            * But there will be no access to post or like a meme until a user account has been created.
 
 
 ## Memes
