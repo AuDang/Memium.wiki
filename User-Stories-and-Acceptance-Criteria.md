@@ -1,7 +1,7 @@
 # User Stories 
 ## Users
 ### Sign Up
-* As an unregistered user, I want to be able to create an account via the signup button.
+* As an unregistered user, I want to be able to create an account via the signup button within the nav bar at the top.
     * When I'm on the `/signup` page:
         * I would like to be able to enter a username, email, and password. 
             * There should also be a confirm password field so the user will know that they have inputted the correct password
@@ -60,7 +60,7 @@
 
  
 ### Viewing Comments
-* As a logged in or logged out user of Meme-ium, I want to be able to view the comments associated to a specific meme.
+* As a logged in or logged out user of Meme-ium, I want to be able to view the comments associated to a specific `/meme/:id`.
     * When I'm on the `/meme/:id` page:
         * I can view all comments assorted by most recent. 
  
