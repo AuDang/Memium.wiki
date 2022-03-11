@@ -52,8 +52,7 @@
     * When I'm on the memes page:
         * I can view the most recently posted memes and all of it's associated contents.
 * As a logged in or logged out user of Meme-ium, I want to be able to view a specific meme along with its associated 
-  comments, likes, and descriptions:
-    * I also want to be able to like and dislike the memes of others as well.
+  comments, likes, and descriptions
 
  
 ### Viewing Comments
@@ -72,6 +71,11 @@
 * As a logged in user, I want to be able to delete my comment by clicking a delete button associated with the meme.
     * When I'm on the `/meme/:id` page:
         * I can click "Delete" to permanently delete a comment I have posted
+
+### Editing a Comment
+
+
+### Adding a Like 
 
 
 ## Search Bar
