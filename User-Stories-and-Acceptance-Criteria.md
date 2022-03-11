@@ -81,7 +81,8 @@
 
 ### Editing a Comment
 * As a logged in user, I would like to be able to edit a comment that I have made on a meme
-    * When I'm on the `/meme/:id` page:
+    * When I'm on the `/meme/:id/comments` page:
+        * There should be a pull down tab within the comment with "Edit" 
         * I want to find a textarea to edit an existing Comment with a “Submit Comment” button below the Meme
 * I can edit and submit an existing comment.
     * So that I can share my thoughts with my friends and Meme creators.
