@@ -55,8 +55,8 @@
   comments, likes, and descriptions.
 
  
--View Comments
--Remove a Like  
+### Viewing Comments
+ 
 ### Add a Comment
 * As a logged-in user, I want to be able to post new Comments on Memes.
     * When I'm on the `/meme/:id` page:
@@ -64,7 +64,7 @@
         * I can write and submit a new Comment.
             * So that I can share my thoughts with my friends and Meme creators.
 
--Deleting Comments
+### Deleting a Comment
 
 
 ### Search
