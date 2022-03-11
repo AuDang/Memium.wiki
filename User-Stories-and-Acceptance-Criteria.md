@@ -29,7 +29,7 @@
     * While on any page of the site:
         * I can log out of my account and after successfully doing so:
             * I want to be redirected back to the `/` home page 
-                * Access to the sites main functionality will be revoked until the user logs back in again
+            * Access to the sites main functionality will be revoked until the user logs back in again
             
 
 
