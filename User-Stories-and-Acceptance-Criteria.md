@@ -57,19 +57,19 @@
  
 ### Viewing Comments
 * As a logged-in or logged-out user of Meme-ium, I want to be able to view the comments associated to a specific meme.
-    * When I'm on the /meme/:id page:
+    * When I'm on the `/meme/:id` page:
         * I can view all comments assorted by most recent. 
  
 ### Add a Comment
 * As a logged-in user, I want to be able to post new Comments on Memes.
-    * When I'm on the /meme/:id page:
+    * When I'm on the `/meme/:id` page:
         * I want to find a textarea to add Comment with a “Submit Comment” button below the Meme 
         * I can write and submit a new Comment.
             * So that I can share my thoughts with my friends and Meme creators.
 
 ### Deleting a Comment
 * As a logged-in user, I want to be able to delete my comment by clicking a delete button associated with the meme.
-    * When I'm on the /meme/:id page:
+    * When I'm on the `/meme/:id` page:
         * I can click "Delete" to permanently delete a comment I have posted
 
 
