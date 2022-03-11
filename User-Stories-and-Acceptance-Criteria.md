@@ -32,6 +32,12 @@
 
 
 ### Demo User 
+* As an unregistered user, I would like an easy to find and clear button on both the /signup and /login pages to allow me 
+  to visit the site as a guest without signing up or logging in.
+    * When I'm on either the `/signup` or `/login` pages:
+        * I can click on a Demo User button to log me in and allow me access as a guest user. 
+        * I can still have the ability to sign up for the website at any point via clicking the signup button.
+
 
 ## Memes
 ### Create Memes
@@ -40,11 +46,23 @@
             * I can paste the link of a meme to submit a new Meme.
                 * So that I can share my thoughts and Memes with my friends.
 
--view a meme
+### Viewing a Meme
+* As a logged-in or logged-out user of Meme-ium, I want to be able to view a selection of the most recent memes.
+    * When I'm on the memes page:
+        * I can view the most recently posted memes
+* As a logged-in or logged-out user of Meme-ium, I want to be able to view a specific meme along with its associated 
+  comments, likes, and descriptions.
+
  
 -View Comments
 -Remove a Like  
--Add a Comments
+### Add a Comment
+* As a logged-in user, I want to be able to post new Comments on Memes.
+    * When I'm on the `/meme/:id` page:
+        * I want to find a textarea to add Comment with a “Submit Comment” button below the Meme 
+        * I can write and submit a new Comment.
+            * So that I can share my thoughts with my friends and Meme creators.
+
 -Deleting Comments
 
 
