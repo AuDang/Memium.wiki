@@ -56,6 +56,9 @@
 
  
 ### Viewing Comments
+* As a logged-in or logged-out user of Meme-ium, I want to be able to view the comments associated to a specific meme.
+    * When I'm on the /meme/:id page:
+        * I can view all comments assorted by most recent. 
  
 ### Add a Comment
 * As a logged-in user, I want to be able to post new Comments on Memes.
