@@ -26,8 +26,9 @@
 ### Log Out
 * As a logged in user I want to log out via an easy find log out button on the navigation bar, preferably where I would find the log in button when I am not logged in.
     * While on any page of the site:
-        * I can log out of my account and be redirected to a page displaying the home page. 
+        * I can log out of my account and be redirected back to the home page. 
             * So that I can easily log out to keep my information secure.
+            
 
 
 ### Demo User 
@@ -73,11 +74,7 @@
 
 ### Editing a Comment
 * As a logged in user, I would like to be able to edit a comment that I have made on a meme
-    * When I'm on the `/meme/:id` page:
-        * I want to find a textarea to edit an existing Comment with a “Submit Comment” button below the Meme 
-        * I can edit and submit an existing comment.
-            * So that I can share my thoughts with my friends and Meme creators.
-        
+    * 
 
 
 
