@@ -28,8 +28,8 @@
 * As a logged in user I want to log out via an easy find log out button on the navigation bar, preferably where I would find the log in button when I am not logged in.
     * While on any page of the site:
         * I can log out of my account and after successfully doing so:
-            * I want to be redirected back to the home page 
-                * So that I can keep my information secure.
+            * I want to be redirected back to the `/` home page 
+                * Access to the sites main functionality will be revoked until the user logs back in again
             
 
 
