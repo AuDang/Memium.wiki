@@ -67,7 +67,7 @@
 ### Deleting a Comment
 
 
-### Search
+## Search
 * As a user I would like to be able to search for a meme via a search button within the navbar:  
    * Within the search function:
       * I want to be able to find a meme that contains a keyword of what I am looking for within the title
