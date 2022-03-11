@@ -42,9 +42,9 @@
 ## Memes
 ### Create Memes
 * As a logged-in user, I want to be able to post new Memes.
-        * When I’m on the `/new-meme` page:
-            * I can paste the link of a meme to submit a new meme.
-                * So that I can share my thoughts and memes with my friends.
+    * When I’m on the `/new-meme` page:
+        * I can paste the link of a meme to submit a new meme.
+            * So that I can share my thoughts and memes with my friends.
 
 
 ### Viewing a Meme
