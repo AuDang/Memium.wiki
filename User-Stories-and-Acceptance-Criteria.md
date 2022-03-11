@@ -24,7 +24,7 @@
 
 
 ### Log Out
-* As a logged-in user I want to log out via an easy find log out button on the navigation bar, preferably where I would 
+* As a logged in user I want to log out via an easy find log out button on the navigation bar, preferably where I would 
   find the log in button when I am not logged in.
     * While on any page of the site:
         * I can log out of my account and be redirected to a page displaying the home page. 
@@ -41,22 +41,23 @@
 
 ## Memes
 ### Create Memes
-* As a logged-in user, I want to be able to post new Memes.
+* As a logged in user, I want to be able to post new Memes.
     * When I’m on the `/new-meme` page:
         * I can paste the link of a meme to submit a new meme.
             * So that I can share my thoughts and memes with my friends.
 
 
 ### Viewing a Meme
-* As a logged-in or logged-out user of Meme-ium, I want to be able to view a selection of the most recent memes.
+* As a logged in or logged out user of Meme-ium, I want to be able to view a selection of the most recent memes.
     * When I'm on the memes page:
-        * I can view the most recently posted memes
-* As a logged-in or logged-out user of Meme-ium, I want to be able to view a specific meme along with its associated 
-  comments, likes, and descriptions.
+        * I can view the most recently posted memes and all of it's associated contents.
+* As a logged in or logged out user of Meme-ium, I want to be able to view a specific meme along with its associated 
+  comments, likes, and descriptions:
+    * I also want to be able to like and dislike the memes of others as well.
 
  
 ### Viewing Comments
-* As a logged-in or logged-out user of Meme-ium, I want to be able to view the comments associated to a specific meme.
+* As a logged in or logged out user of Meme-ium, I want to be able to view the comments associated to a specific meme.
     * When I'm on the `/meme/:id` page:
         * I can view all comments assorted by most recent. 
  
@@ -68,7 +69,7 @@
             * So that I can share my thoughts with my friends and Meme creators.
 
 ### Deleting a Comment
-* As a logged-in user, I want to be able to delete my comment by clicking a delete button associated with the meme.
+* As a logged in user, I want to be able to delete my comment by clicking a delete button associated with the meme.
     * When I'm on the `/meme/:id` page:
         * I can click "Delete" to permanently delete a comment I have posted
 
