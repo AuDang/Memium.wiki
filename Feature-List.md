@@ -9,11 +9,11 @@
 * Users can view on a meme and view the title of the individual meme
 * Users will be able to post a meme 
 
-3. Like/Dislike Meme
-* Users can like/dislike a meme
-* Users can remove their like/dislike of a meme
-* Users can like/dislike a comment
-* Users can remove like/dislike from a comment
+3. Like A Meme
+* Users can like a meme
+* Users can remove their like from a meme
+* Users can like a comment
+* Users can remove like from a comment
 
 4. Comment On Meme
 * Users can add a comment to a meme
