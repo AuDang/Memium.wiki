@@ -1,5 +1,6 @@
-![image](https://user-images.githubusercontent.com/91802108/157967510-698909b2-b934-4a9e-8fe0-731354562db5.png)
-![image](https://user-images.githubusercontent.com/91802108/157967466-6d869ce7-6169-4c96-aefe-f452969828d1.png)
+![image](https://user-images.githubusercontent.com/91802108/159185765-8e1acf6e-6fe3-4c75-93c0-15ec3fb65f67.png)
+![image](https://user-images.githubusercontent.com/91802108/159185772-b0e2b498-8ea1-4c75-9b38-1d36c4075717.png)
+
 
 
 https://dbdiagram.io/d/6226932d61d06e6eadbc5e94
@@ -15,22 +16,23 @@ Table users {
   password varchar
 }
 
-Table meme {
+Table memes {
   id int [pk, increment]
   name varchar
-  creator_id int
+  meme_url varchar
+  user_id int
  }
 
 Table comments {
   id int [pk, increment]
-  users_id int
+  user_id int
   content text
   meme_id int
 }
 
 Table likes {
-  users_id int
-  meme_id int
+  user_id int
+  memes_id int
   liked boolean
 }
 
@@ -52,12 +54,12 @@ Table likes {
 
 
 
-Ref: "likes"."users_id" > "users"."id"
+Ref: "likes"."user_id" > "users"."id"
 
-Ref: "likes"."meme_id" < "meme"."id"
+Ref: "likes"."memes_id" < "memes"."id"
 
-Ref: "users"."id" < "comments"."users_id"
+Ref: "users"."id" < "comments"."user_id"
 
-Ref: "comments"."meme_id" < "meme"."id"
+Ref: "comments"."meme_id" < "memes"."id"
 
-Ref: "meme"."creator_id" < "users"."id"
+Ref: "memes"."user_id" < "users"."id"
