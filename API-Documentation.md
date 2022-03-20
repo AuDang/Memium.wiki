@@ -10,5 +10,4 @@
 ## Meme Likes
 ### A logged in user can like or unlike a meme that updates immediately without causing a redirect or refresh
 `POST /meme/:id/likes`
-`PUT /meme/:id/likes`
-`DELETE /meme/:id/likes`
+
