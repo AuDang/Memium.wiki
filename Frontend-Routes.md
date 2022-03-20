@@ -25,7 +25,6 @@
 
 * GET /meme/:id
 * POST /meme/:id/likes
-* DELETE /meme/:id/likes
 * POST /meme/:id/comments
 * DELETE /meme/:id/comments/:id
 
