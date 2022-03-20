@@ -89,12 +89,12 @@
 
 
 ### Adding a Like 
-* As a logged in user, I want to be able to upvote or downvote memes.
+* As a logged in user, I want to be able to like or unlike memes.
     * When I'm on the `/memes/:id` page:
-        * I can click a button to upvote or downvote the meme.
-            * So that I can show if I like or dislike a meme.
-            * Both buttons will be on the bottom left of each meme
-            * The total of the difference between upvotes and downvotes will be displayed as a total between the two buttons
+        * I can click a button to like and unlike a meme.
+            * So that I can show if I like a meme.
+            * The button will be on the bottom of each meme
+            * The total number of likes will be displayed under each meme 
 
 
 ## Search Bar
